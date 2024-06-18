@@ -1,10 +1,10 @@
-# Author
+## Author
 Juan Sebastián Vásquez Vega
-# Abstract
+## Abstract
 The project consists of developing a collaborative multiplayer Tetris game. In this game, multiple players can move pieces simultaneously on a single board, earning points by completing lines. The goal is to encourage cooperation and strategy in a classic game environment.
 
-# Description
-## Background
+## Description
+### Background
 Tetris is a popular puzzle video game created by Russian software engineer Alekséi Pázhitnov in 1984. The objective of the game is to manipulate a series of geometric pieces called "tetrominoes", which fall from the top of the screen, so that they fit together and form Complete horizontal lines without gaps. When a line is completed, it disappears, and the remaining blocks move down, making room for more pieces. The game ends when the pieces accumulate to the top of the screen. Tetris is known for its simplicity and its ability to challenge the player's spatial thinking and coordination skills.
 
 Traditionally, Tetris is a single-player game, but there are multiplayer variants that introduce direct competition between players.
@@ -15,14 +15,14 @@ Traditionally, Tetris is a single-player game, but there are multiplayer variant
 </p>
 
 
-## Problem to be Solved
+### Problem to be Solved
 The project addresses the lack of collaborative options in existing Tetris games. Most multiplayer versions focus on competition, where players compete against each other to get the highest score. This project proposes a different dynamic, where players must work together on a single board to achieve a common goal, thus promoting collaboration and teamwork.
 
-## User Stories
-### Diagram 
+### User Stories
+#### Diagram 
 ![User Stories diagram](https://github.com/Sebasvasquezz/Collaborative-Multiplayer-Tetris/assets/142455613/66327d7f-9ee7-490f-a2ee-fa56c8225cf7)
 
-### Description
+#### Description
 **1. User Registration:**
 As a new player, I want to register on the platform to access and play.
    
