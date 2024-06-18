@@ -1,12 +1,11 @@
-# Collaborative Multiplayer Tetris
+# Tetris Co-op
 
 ## Author
 Juan Sebastián Vásquez Vega
 ## Abstract
 The project consists of developing a collaborative multiplayer Tetris game. In this game, multiple players can move pieces simultaneously on a single board, earning points by completing lines. The goal is to encourage cooperation and strategy in a classic game environment.
 
-## Description
-### Background
+## Background
 Tetris is a popular puzzle video game created by Russian software engineer Alekséi Pázhitnov in 1984. The objective of the game is to manipulate a series of geometric pieces called "tetrominoes", which fall from the top of the screen, so that they fit together and form Complete horizontal lines without gaps. When a line is completed, it disappears, and the remaining blocks move down, making room for more pieces. The game ends when the pieces accumulate to the top of the screen. Tetris is known for its simplicity and its ability to challenge the player's spatial thinking and coordination skills.
 
 Traditionally, Tetris is a single-player game, but there are multiplayer variants that introduce direct competition between players.
@@ -17,8 +16,16 @@ Traditionally, Tetris is a single-player game, but there are multiplayer variant
 </p>
 
 
-### Problem to be Solved
-The project addresses the lack of collaborative options in existing Tetris games. Most multiplayer versions focus on competition, where players compete against each other to get the highest score. This project proposes a different dynamic, where players must work together on a single board to achieve a common goal, thus promoting collaboration and teamwork.
+## Game Description
+Tetris Co-op is a real-time multiplayer version of the classic Tetris game. In this game:
+
+**Tetris Board:** Players work together to place falling Tetris pieces on a shared board, aiming to clear as many lines as possible.
+
+**Collaboration:** Unlike traditional competitive multiplayer Tetris games, this version emphasizes teamwork.
+
+**Real-time Multiplayer:** The application allows multiple users to connect and play simultaneously on the same board, fostering a collaborative environment.
+
+**Shared Goal:** The main objective is to achieve a common goal, such as clearing a specific number of lines or achieving a high score through coordinated efforts.
 
 ### User Stories Diagram
 
