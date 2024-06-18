@@ -19,13 +19,13 @@ Traditionally, Tetris is a single-player game, but there are multiplayer variant
 ## Game Description
 Tetris Co-op is a real-time multiplayer version of the classic Tetris game. In this game:
 
-**Tetris Board:** Players work together to place falling Tetris pieces on a shared board, aiming to clear as many lines as possible.
+* **Tetris Board:** Players work together to place falling Tetris pieces on a shared board, aiming to clear as many lines as possible.
 
-**Collaboration:** Unlike traditional competitive multiplayer Tetris games, this version emphasizes teamwork.
+* **Collaboration:** Unlike traditional competitive multiplayer Tetris games, this version emphasizes teamwork.
 
-**Real-time Multiplayer:** The application allows multiple users to connect and play simultaneously on the same board, fostering a collaborative environment.
+* **Real-time Multiplayer:** The application allows multiple users to connect and play simultaneously on the same board, fostering a collaborative environment.
 
-**Shared Goal:** The main objective is to achieve a common goal, such as clearing a specific number of lines or achieving a high score through coordinated efforts.
+* **Shared Goal:** The main objective is to achieve a common goal, such as clearing a specific number of lines or achieving a high score through coordinated efforts.
 
 ### User Stories Diagram
 
