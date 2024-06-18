@@ -1,3 +1,7 @@
+# Collaborative Multiplayer Tetris
+
+# Author
+Juan Sebastián Vásquez Vega
 # Abstract
 The project consists of developing a collaborative multiplayer Tetris game. In this game, multiple players can move pieces simultaneously on a single board, earning points by completing lines. The goal is to encourage cooperation and strategy in a classic game environment.
 
@@ -21,24 +25,21 @@ The project addresses the lack of collaborative options in existing Tetris games
 ![User Stories diagram](https://github.com/Sebasvasquezz/Collaborative-Multiplayer-Tetris/assets/142455613/66327d7f-9ee7-490f-a2ee-fa56c8225cf7)
 
 ### Description
-**1. User Registration**
-
-   As a new player, I want to register on the platform to access and play.
+**1. User Registration:**
+As a new player, I want to register on the platform to access and play.
    
    **Acceptance Criteria:**
    * The registration form must request a short name, which will be the player's name.
 
-**2. Start Game**
-
-   As a player, I want to join a game to play and collaborate with other players in real-time.
+**2. Start Game:**
+As a player, I want to join a game to play and collaborate with other players in real-time.
    
    **Acceptance Criteria:**
    * A distinctive color is assigned to the pieces.
    * The game starts when all players agree.
 
-**3. Move Pieces**
-
-   As a player, I want to move the Tetris pieces to participate in the game.
+**3. Move Pieces:**
+As a player, I want to move the Tetris pieces to participate in the game.
   
    **Acceptance Criteria:**
    * The player can move pieces to the left, right, and make them fall faster.
@@ -46,24 +47,21 @@ The project addresses the lack of collaborative options in existing Tetris games
    * Each player's movements must be visible to all players.
    * There must be a mechanism to avoid collisions between pieces controlled by different players.
 
-**4. Complete Lines**
-
-   As a player, I want to earn points by completing lines to feel progress and success in the game.
+**4. Complete Lines:**
+As a player, I want to earn points by completing lines to feel progress and success in the game.
    
    **Acceptance Criteria:**
    * TA predefined number of points should be awarded to the player who completes a line and to the overall score.
    * The completed line should disappear, and the remaining pieces should fall correctly.
 
-**5. Scoring**
-
-   As a player, I want to view the points each player has in the game and the overall score to see who is the best player and how the game is going overall.
+**5. Scoring:**
+As a player, I want to view the points each player has in the game and the overall score to see who is the best player and how the game is going overall.
    
    **Acceptance Criteria:**
    * Achieve visualization of all players' scores and the overall score.
 
-**6. Statistics Consultation**
-
-   As a player, I want to consult the history of best scores to know who has the highest score.
+**6. Statistics Consultation:**
+As a player, I want to consult the history of best scores to know who has the highest score.
    
    **Acceptance Criteria:**
    * Achieve visualization of the highest scores both individually and collectively.
