@@ -1,5 +1,3 @@
-# Collaborative Multiplayer Tetris
-
 # Author
 Juan Sebastián Vásquez Vega
 # Abstract
