@@ -24,11 +24,11 @@ Tetris Co-op is a real-time multiplayer version of the classic Tetris game. In t
 * **Real-time Multiplayer:** The application allows multiple users to connect and play simultaneously on the same board, fostering a collaborative environment.
 * **Shared Goal:** The main objective is to achieve a common goal, such as clearing a specific number of lines or achieving a high score through coordinated efforts.
 
-### User Stories Diagram
+## User Stories Diagram
 
 ![User Stories Diagram](https://github.com/Sebasvasquezz/Collaborative-Multiplayer-Tetris/assets/142455613/66327d7f-9ee7-490f-a2ee-fa56c8225cf7)
 
-### Description
+## Description
 **1. User Registration:**
 As a new player, I want to register on the platform to access and play.
    
