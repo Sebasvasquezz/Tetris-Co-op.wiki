@@ -12,7 +12,7 @@ Traditionally, Tetris is a single-player game, but there are multiplayer variant
 
 
 <p align="center">
-    <img src="https://github.com/Sebasvasquezz/Collaborative-Multiplayer-Tetris/assets/142455613/36f11346-b61e-4330-9325-4693cd25b2cf" alt="Traditional Tetris" width="150"/>
+    <img src="https://github.com/Sebasvasquezz/Collaborative-Multiplayer-Tetris/assets/142455613/36f11346-b61e-4330-9325-4693cd25b2cf" alt="Traditional Tetris" width="200"/>
 </p>
 
 
