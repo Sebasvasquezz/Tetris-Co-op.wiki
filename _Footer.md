@@ -33,7 +33,7 @@ Tetris Co-op is a real-time multiplayer version of the classic Tetris game. In t
 **1. User Registration:**
 As a new player, I want to register on the platform to access and play.
    
-   **Acceptance Criteria:**
+**Acceptance Criteria:**
    * The registration form must request a short name, which will be the player's name.
 
 **2. Start Game:**
