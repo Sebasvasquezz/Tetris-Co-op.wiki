@@ -1,3 +1,5 @@
+# Collaborative Multiplayer Tetris
+
 ## Author
 Juan Sebastián Vásquez Vega
 ## Abstract
@@ -18,11 +20,11 @@ Traditionally, Tetris is a single-player game, but there are multiplayer variant
 ### Problem to be Solved
 The project addresses the lack of collaborative options in existing Tetris games. Most multiplayer versions focus on competition, where players compete against each other to get the highest score. This project proposes a different dynamic, where players must work together on a single board to achieve a common goal, thus promoting collaboration and teamwork.
 
-### User Stories
-#### Diagram 
-![User Stories diagram](https://github.com/Sebasvasquezz/Collaborative-Multiplayer-Tetris/assets/142455613/66327d7f-9ee7-490f-a2ee-fa56c8225cf7)
+### User Stories Diagram
 
-#### Description
+![User Stories Diagram](https://github.com/Sebasvasquezz/Collaborative-Multiplayer-Tetris/assets/142455613/66327d7f-9ee7-490f-a2ee-fa56c8225cf7)
+
+### Description
 **1. User Registration:**
 As a new player, I want to register on the platform to access and play.
    
