@@ -1,1 +1,1 @@
-Welcome to the Collaborative-Multiplayer-Tetris wiki!
+Welcome to the Tetris Co-op wiki!
