@@ -12,7 +12,7 @@ Traditionally, Tetris is a single-player game, but there are multiplayer variant
 
 
 <p align="center">
-    <img src="https://github.com/Sebasvasquezz/Collaborative-Multiplayer-Tetris/assets/142455613/36f11346-b61e-4330-9325-4693cd25b2cf" alt="Traditional Tetris" width="200"/>
+    <img src="https://github.com/Sebasvasquezz/Collaborative-Multiplayer-Tetris/assets/142455613/36f11346-b61e-4330-9325-4693cd25b2cf" alt="Traditional Tetris" width="150"/>
 </p>
 
 
@@ -25,8 +25,9 @@ Tetris Co-op is a real-time multiplayer version of the classic Tetris game. In t
 * **Shared Goal:** The main objective is to achieve a common goal, such as clearing a specific number of lines or achieving a high score through coordinated efforts.
 
 ## User Stories Diagram
-
-![User Stories Diagram](https://github.com/Sebasvasquezz/Collaborative-Multiplayer-Tetris/assets/142455613/66327d7f-9ee7-490f-a2ee-fa56c8225cf7)
+<p align="center">
+  <img src="https://github.com/Sebasvasquezz/Collaborative-Multiplayer-Tetris/assets/142455613/66327d7f-9ee7-490f-a2ee-fa56c8225cf7" alt="User Stories Diagram" width="300"/>
+</p>
 
 ## Description
 **1. User Registration:**
