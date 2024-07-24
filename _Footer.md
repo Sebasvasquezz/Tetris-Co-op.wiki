@@ -24,11 +24,7 @@ Tetris Co-op is a real-time multiplayer version of the classic Tetris game. In t
 * **Real-time Multiplayer:** The application allows multiple users to connect and play simultaneously on the same board, fostering a collaborative environment.
 * **Shared Goal:** The main objective is to achieve a common goal, such as clearing a specific number of lines or achieving a high score through coordinated efforts.
 
-## User Stories Diagram
-<p align="center">
-  <img src="https://github.com/Sebasvasquezz/Collaborative-Multiplayer-Tetris/assets/142455613/66327d7f-9ee7-490f-a2ee-fa56c8225cf7" alt="User Stories Diagram" width="500"/>
-</p>
-
+## User Stories
 ## Description
 **1. User Registration:**
 As a new player, I want to register on the platform to access and play.
@@ -70,3 +66,105 @@ As a player, I want to consult the history of best scores to know who has the hi
    
    **Acceptance Criteria:**
    * Achieve visualization of the highest scores both individually and collectively.
+
+**7. Join Game:**
+As a player, I want to join a game session so that I can participate in the Tetris game.
+
+   **Acceptance Criteria:**
+   * The player sends a "JOIN" message with their name.
+   * The server adds the player to the game session.
+   * The server assigns a random color to the player.
+   * The server sends an updated list of players to all connected clients.
+
+---
+
+**8. Use Case 2: Mark Player Ready:**
+As a player, I want to indicate that I am ready to start the game so that the game can begin when all players are ready.
+
+   **Acceptance Criteria:**
+   * The player sends a "PLAYER_READY" message.
+   * The server updates the player's ready status.
+   * The server sends an updated player status to all connected clients.
+   * The server starts the game when all players are ready.
+
+---
+
+**9. Request New Tetromino:**
+As a player, I want to request a new tetromino so that I can continue playing the game.
+
+   **Acceptance Criteria:**
+   * The player sends a "REQUEST_NEW_TETROMINO" message.
+   * The server generates a random tetromino.
+   * The server sends the new tetromino to the requesting player.
+   * The server broadcasts the updated game state to all connected clients.
+
+---
+
+**10. Update Game State:**
+As a player, I want to send my game state updates to the server so that the server can synchronize the game state with all players.
+
+   **Acceptance Criteria:**
+   * The player sends a "GAME_STATE" message with the current game state.
+   * The server updates the game state based on the received data.
+   * The server broadcasts the updated game state to all connected clients.
+
+---
+
+**11. Scoring:**
+As a player, I want to view the points each player has in the game and the overall score to see who is the best player and how the game is going overall.
+
+   **Acceptance Criteria:**
+   * Achieve visualization of all players' scores and the overall score.
+
+---
+
+**12. Player Lost:**
+As a player, I want to notify the server when I lose the game so that the server can handle the game over logic.
+
+   **Acceptance Criteria:**
+   * The player sends a "PLAYER_LOST" message.
+   * The server requests scores from all players.
+   * The server handles the game over logic and sends a "REQUEST_SCORES" message to all players.
+
+---
+
+**13. Send Score:**
+As a player, I want to send my score to the server so that it can be recorded and displayed.
+
+### Acceptance Criteria:
+   * The player sends a "SEND_SCORE" message with their score.
+   * The server updates the player's score in the game state and database.
+   * The server saves the score to the ScoreRepository.
+
+---
+
+**14. Request Final Scores:**
+As a player, I want to request the final scores so that I can see the results of the game.
+
+   **Acceptance Criteria:**
+   * The player sends a "REQUEST_FINAL_SCORES" message.
+   * The server sends a "FINAL_SCORES" message with the final scores to all players.
+   * The final scores are displayed to the players.
+
+---
+
+**15. Connection Established:**
+As a system, I want to handle a WebSocket connection being established so that I can manage the player's session.
+
+   **Acceptance Criteria:**
+   * A WebSocket connection is established.
+   * The server adds the session to the list of sessions.
+   * The server initializes the player's status.
+   * The server sends an updated player status to all connected clients.
+
+---
+**16.  Connection Closed:**
+As a system, I want to handle a WebSocket connection being closed so that I can manage the player's session and update the game state.
+
+   **Acceptance Criteria:**
+   * A WebSocket connection is closed.
+   * The server removes the session from the list of sessions.
+   * The server updates the player's status.
+   * The server sends an updated player status to all connected clients.
+
+
