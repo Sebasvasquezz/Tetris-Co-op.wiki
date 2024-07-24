@@ -90,7 +90,7 @@ As a player, I want to join a game session so that I can participate in the Tetr
 
 ---
 
-**8. Use Case 2: Mark Player Ready:**
+**8. Mark Player Ready:**
 As a player, I want to indicate that I am ready to start the game so that the game can begin when all players are ready.
 
    **Acceptance Criteria:**
