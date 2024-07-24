@@ -32,12 +32,16 @@ As a new player, I want to register on the platform to access and play.
 **Acceptance Criteria:**
    * The registration form must request a short name, which will be the player's name.
 
+---
+
 **2. Start Game:**
 As a player, I want to join a game to play and collaborate with other players in real-time.
    
    **Acceptance Criteria:**
    * A distinctive color is assigned to the pieces.
    * The game starts when all players agree.
+
+---
 
 **3. Move Pieces:**
 As a player, I want to move the Tetris pieces to participate in the game.
@@ -48,6 +52,8 @@ As a player, I want to move the Tetris pieces to participate in the game.
    * Each player's movements must be visible to all players.
    * There must be a mechanism to avoid collisions between pieces controlled by different players.
 
+---
+
 **4. Complete Lines:**
 As a player, I want to earn points by completing lines to feel progress and success in the game.
    
@@ -55,17 +61,23 @@ As a player, I want to earn points by completing lines to feel progress and succ
    * TA predefined number of points should be awarded to the player who completes a line and to the overall score.
    * The completed line should disappear, and the remaining pieces should fall correctly.
 
+---
+
 **5. Scoring:**
 As a player, I want to view the points each player has in the game and the overall score to see who is the best player and how the game is going overall.
    
    **Acceptance Criteria:**
    * Achieve visualization of all players' scores and the overall score.
 
+---
+
 **6. Statistics Consultation:**
 As a player, I want to consult the history of best scores to know who has the highest score.
    
    **Acceptance Criteria:**
    * Achieve visualization of the highest scores both individually and collectively.
+
+---
 
 **7. Join Game:**
 As a player, I want to join a game session so that I can participate in the Tetris game.
